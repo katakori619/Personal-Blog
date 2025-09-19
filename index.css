@@ -1,0 +1,32 @@
+@import "tailwindcss";
+body{
+    background-color: #F5E7DE;
+      font-family: "Roboto Condensed", sans-serif;
+}
+
+.buttons button:hover{
+    background-color: #F2BFA4;
+    color: white;
+}
+img{
+    height: 200px;
+}
+.links a:hover{
+    color: white;
+}
+.active{
+    background-color: #F2BFA4;
+    color: white;
+}
+
+.card {
+  transition: all 0.3s ease-in-out;
+  opacity: 1;
+  transform: scale(1);
+}
+
+.card.hide {
+  opacity: 0;
+  transform: scale(0.9);
+  pointer-events: none;
+}
